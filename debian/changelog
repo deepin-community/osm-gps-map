@@ -1,3 +1,9 @@
+osm-gps-map (1.2.0-1deepin1) unstable; urgency=medium
+
+  * fix: cannot build the package because of missing files
+
+ -- sisungo <sisungo@icloud.com>  Thu, 23 Oct 2025 18:11:02 +0800
+
 osm-gps-map (1.2.0-1) unstable; urgency=medium
 
   * Team upload.

@@ -1,0 +1,18 @@
+--- /dev/null
++++ osm-gps-map-1.2.0/docs/reference/version.xml.in
+@@ -0,0 +1 @@
++@AC_PACKAGE_VERSION@
+--- /dev/null
++++ osm-gps-map-1.2.0/osmgpsmap-1.0.pc.in
+@@ -0,0 +1,11 @@
++prefix=@prefix@
++exec_prefix=@exec_prefix@
++libdir=@libdir@
++includedir=@includedir@
++
++Name: @PACKAGE_NAME@
++Description: Moving map widget using openstreet map data
++Version: @PACKAGE_VERSION@
++Requires: gtk+-3.0 libsoup-3.0
++Libs: -L${libdir} -losmgpsmap-1.0
++Cflags: -I${includedir}/osmgpsmap-1.0
